@@ -1,0 +1,43 @@
+
+## 1. Incident Management: Priorität aus Auswirkung und Dringlichkeit (echte Berechnung)
+Auswirkung 1, Dringlichkeit 1 -> Priorität 1
+Auswirkung 1, Dringlichkeit 2 -> Priorität 2
+Auswirkung 2, Dringlichkeit 1 -> Priorität 2
+Auswirkung 2, Dringlichkeit 2 -> Priorität 3
+Auswirkung 2, Dringlichkeit 3 -> Priorität 4
+Auswirkung 3, Dringlichkeit 3 -> Priorität 5
+
+## 2. Major Incident: Zeitlinie und Dauer (echte Rechnung)
+Bis Ausruf: 10 Min, bis Workaround: 90 Min, bis Behebung: 180 Min
+
+## 3. Service Requests: Anfrage in Aufgaben zerlegen (Modell)
+ - Genehmigung Vorgesetzter
+ - Konto anlegen
+ - Zugang einrichten
+ - Bestätigung an Kunde
+
+## 4. Problem Management: wiederkehrende Kategorien und Known Errors (echte Zählung)
+Software   14 Incidents -> Problem-Datensatz prüfen
+Hardware   13 Incidents -> Problem-Datensatz prüfen
+Netzwerk   13 Incidents -> Problem-Datensatz prüfen
+Datenbank  10 Incidents -> Problem-Datensatz prüfen
+Zugang     10 Incidents -> Problem-Datensatz prüfen
+
+## 5. Change Enablement: Änderungsart und Genehmigung (Regelmodell)
+Passwort-Vorlage ändern      Standard   vorab genehmigt
+Firewall-Regel ändern        Normal     Bewertung und CAB
+Ausfall, Korrektur sofort    Emergency  verkürzte Genehmigung, nachträgliche Prüfung
+
+## 6. SLA und OLA: Fristen gegen Ziele (echte SQL-Abfrage)
+Prio 1 Ziel   60 Min:  0 von  6 erfüllt
+Prio 2 Ziel  240 Min:  0 von  8 erfüllt
+Prio 3 Ziel 1440 Min: 10 von 19 erfüllt
+Prio 4 Ziel 2880 Min:  5 von  5 erfüllt
+
+## 7. Eskalation und Swarming: Wartezeit mit und ohne gemeinsame Bearbeitung (Rechnung)
+Ohne Swarming: 4 Übergaben x 30 Min = 120 Min
+Mit Swarming: gemeinsamer Kanal, 15 Min
+
+## 8. Operational Controls: Definition of Done für Incidents prüfen (echte Prüfung)
+Gelöst oder geschlossen ohne Lösungszeit: 0
+Wiedereröffnet: 16 von 60

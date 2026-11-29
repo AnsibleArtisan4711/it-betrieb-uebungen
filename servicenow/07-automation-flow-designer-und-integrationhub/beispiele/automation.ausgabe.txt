@@ -1,0 +1,31 @@
+
+## 1. Flow-Grundlagen: Auslöser, Bedingung, Aktion als Funktion (Modell)
+{'prio': 1, 'grp': 'Service Desk'} -> ['Gruppe auf Netzwerk setzen', 'Teamleitung benachrichtigen']
+{'prio': 4, 'grp': 'Service Desk'} -> keine Aktion
+
+## 2. Fehlerbehandlung: Wiederholungen mit Wartezeit (echte Rechnung)
+Versuch 1 fehlgeschlagen, warte 1 s
+Versuch 2 fehlgeschlagen, warte 2 s
+Versuch 3 fehlgeschlagen, warte 4 s
+nach 3 Versuchen: in Fehlerliste (Dead-letter) ablegen
+
+## 3. IntegrationHub-Konzepte: Datenfelder zwischen Schritten durchreichen (Modell)
+{'text': 'Neues Ticket INC1001 mit Status New'}
+
+## 4. Orchestrierung: Reihenfolge von Aktionen nach Abhängigkeiten (echte Sortierung)
+Backup -> Update -> Neustart -> Test
+
+## 5. Ereignisgesteuerte Automation: Dubletten erkennen (echte Deduplikation)
+4 Ereignisse -> 2 Aufträge [('db-01', 'CPU'), ('web-01', 'Antwort')]
+
+## 6. Sicherheit: Zugangsdaten nicht im Klartext ablegen (echte Mustersuche)
+flow_a   KLARTEXT-GEHEIMNIS
+flow_b   ok
+
+## 7. Testing von Flows: Testfälle mit erwartetem Ergebnis (echte Prüfung)
+{'prio': 1} soll eskalieren ist eskalieren -> ok
+{'prio': 3} soll nichts ist nichts -> ok
+{'prio': 1} soll nichts ist eskalieren -> FEHLER
+
+## 8. Fehlerbehebung: Prüfreihenfolge, wenn ein Flow nicht läuft (Programm)
+Ursache: Konto hat Rechte nicht erfüllt

@@ -1,0 +1,35 @@
+
+## 1. Dictionary und Felder: Feldtypen und Auswahlwerte prüfen (echt aus SQLite)
+name           TEXT
+klasse         TEXT
+besitzer       TEXT
+status         TEXT
+umgebung       TEXT
+geprueft_tage  INT
+Auswahlwerte Status: ['In Use', 'Installed', 'Retired']
+
+## 2. Beziehungen: Referenzen auf unbekannte Objekte finden (echte Prüfung)
+Unbekannte CI-Namen in Incidents: ['srv-gone'] - betroffene Incidents: 9
+
+## 3. CMDB-Grundbegriffe: Klassen und Beziehungstypen zählen (echte SQL-Abfrage)
+Klassen: {'Anwendung': 2, 'Datenbank': 1, 'Laptop': 1, 'Server': 3, 'Switch': 1}
+Beziehungstypen: {'Connected by': 2, 'Depends on': 1, 'Runs on': 2}
+
+## 4. CMDB-Governance: Objekte ohne Besitzer und überfällige Prüfungen (echte Prüfung)
+Ohne Besitzer: ['app-mail', 'srv-app02']
+Prüfung älter als 180 Tage: ['app-mail', 'srv-app02', 'srv-test01']
+
+## 5. Import und Reconciliation: Quelle gegen CMDB abgleichen (echt)
+neu: ['srv-neu09']
+nicht mehr in Quelle: ['app-mail', 'app-shop', 'lap-0007', 'srv-app02']
+
+## 6. Datenqualität messen: Vollständigkeit und Aktualität (echte Rechnung)
+Vollständigkeit (Besitzer): 6 von 8 = 75 %
+Aktualität (Prüfung <= 180 Tage): 5 von 8 = 62 %
+
+## 7. Impact-Analyse: betroffene Objekte entlang der Beziehungen (echte Graphensuche)
+Fällt srv-db01 aus, betroffen: ['app-shop', 'srv-app01']
+Fällt sw-core01 aus, betroffen: ['app-mail', 'app-shop', 'srv-app01', 'srv-app02']
+
+## 8. Troubleshooting Daten: verwaiste Beziehungen finden (echte Prüfung)
+Verwaiste Beziehungen: [('app-alt', 'srv-weg')]

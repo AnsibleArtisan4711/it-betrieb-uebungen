@@ -1,0 +1,40 @@
+
+## 1. Listen-Design: Filter und Sortierung auf Incidents (echte SQL-Abfrage)
+Offene Incidents Prio 1 und 2, nach Priorität sortiert:
+  ('INC1011', 1, 'Anwendungen')
+  ('INC1019', 1, 'Datenbank')
+  ('INC1028', 1, 'Netzwerk')
+  ('INC1029', 1, 'Datenbank')
+  ('INC1007', 2, 'Netzwerk')
+
+## 2. Formulare und UI Policies: Feld sichtbar oder Pflicht je Zustand (Regelmodell)
+New        -> keine Zusatzfelder
+On Hold    -> Grund für Wartestatus Pflicht
+Resolved   -> Lösungsnotiz Pflicht und sichtbar
+
+## 3. Client-Validierung: Eingaben prüfen wie ein onSubmit-Skript (Modell, kein Client Script)
+{'kurz': 'VPN geht nicht', 'prio': 3} -> ['ok']
+{'kurz': 'kaputt', 'prio': 1} -> ['Kurzbeschreibung zu kurz', 'Auswirkung fehlt bei Prio 1']
+
+## 4. Service Portal: Klickpfade bewerten (Rechnung)
+Suche nach Stichwort                       2 Klicks
+Kategorie, Katalogeintrag                  3 Klicks
+Katalog mit 60 Einträgen auf einer Seite   1 Klicks (unübersichtlich)
+
+## 5. Workspaces und Datenbindung: Spalten eines Listenfensters festlegen (Modell)
+{'number': 'INC1001', 'prio': 3, 'state': 'Resolved', 'grp': 'Netzwerk'}
+{'number': 'INC1002', 'prio': 2, 'state': 'Resolved', 'grp': 'Netzwerk'}
+{'number': 'INC1003', 'prio': 4, 'state': 'Closed', 'grp': 'Service Desk'}
+
+## 6. Approvals und UX: Vertretung bei Abwesenheit (echte Auswahl)
+anna   -> Vertretung ben
+dora   -> selbst
+clara  -> selbst
+
+## 7. Accessibility und Standards: Pflichtangaben an Formularfeldern prüfen (echte Prüfung)
+kurz   Beschriftung ok, Hilfetext ok
+x1     Beschriftung FEHLT, Hilfetext fehlt
+
+## 8. Fehlerbilder: Konflikte zwischen UI Policies finden (echte Prüfung)
+feld_a   KONFLIKT [('R1', 'sichtbar'), ('R2', 'ausgeblendet')]
+feld_b   ok

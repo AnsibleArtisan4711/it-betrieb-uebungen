@@ -1,0 +1,32 @@
+
+## 1. Update Sets: Reihenfolge nach Abhängigkeiten (echte Sortierung)
+Tabelle X -> Regel Y -> Formular Z
+
+## 2. Upgrade-Prozess: Regressionstests vorher und nachher (echter Vergleich)
+Anmeldung          vorher ok  nachher ok     
+Incident anlegen   vorher ok  nachher ok     
+Katalog            vorher ok  nachher FEHLER <- prüfen
+
+## 3. Release Management: Freeze Window und Go/No-Go (echte Prüfung)
+2026-12-10 -> Go möglich
+2026-12-20 -> No-Go (Freeze)
+
+## 4. Migration und Cutover: Datenmenge und Dauer (Rechnung)
+200000 Datensätze bei 5000 je Stunde -> 40 Stunden (erfundene Rate)
+Rückfallplan: Quellsystem bleibt bis Abnahme schreibgeschützt erhalten
+
+## 5. Backup und Restore: Wiederherstellungstest mit Prüfsumme (echt)
+Sicherung identisch zum Original: True
+Incidents in der Sicherung: 60
+
+## 6. BCDR: RPO und RTO gegen Anforderung (Rechnung)
+Sicherung alle 24 h -> RPO bis 24 h; Wiederherstellung 6 h -> RTO 6 h; Anforderung RPO 4 h: LÜCKE
+
+## 7. Performance nach Upgrade: Baseline gegen neue Messung (echte Rechnung)
+Listenaufbau ms  vorher  800 nachher  950 -> +19 % (prüfen)
+Speichern ms     vorher  300 nachher  290 -> -3 %
+
+## 8. Continual Improvement: Maßnahmen nach Wirkung durch Aufwand ordnen (echte Sortierung)
+Artikel für Top-3-Themen         Wirkung 8 Aufwand 2 -> 4.0
+Eskalationsregeln vereinfachen   Wirkung 5 Aufwand 3 -> 1.7
+Portal neu gestalten             Wirkung 7 Aufwand 8 -> 0.9

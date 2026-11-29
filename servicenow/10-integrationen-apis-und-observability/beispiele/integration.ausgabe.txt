@@ -1,0 +1,39 @@
+
+## 1. REST-API-Grundlagen: lokaler Testserver, Lesen mit und ohne Token
+(200, {'number': 'INC1001', 'state': 'New'})
+(401, {'fehler': 'nicht angemeldet'})
+(404, {'fehler': 'unbekannt'})
+
+## 2. Auslöser und Muster: eingehend und ausgehend zuordnen (Zuordnung)
+Monitoring meldet Alarm                          eingehend (REST oder Event)
+Ticket-Status ändert, Chat wird benachrichtigt   ausgehend (Webhook)
+Zeilen aus einer CSV-Datei                       Import mit Transformation
+
+## 3. Anlegen per POST: Fall mit und ohne Pflichtfeld (Modell der Prüfung)
+(201, 'angelegt')
+(400, 'short_description fehlt')
+
+## 4. MID Server: Verbindung nach außen statt Einwahl von außen (Modellannahme)
+Instanz -> internes Netz   blockiert (Firewall)
+MID Server -> Instanz      ausgehend erlaubt, Proxy beachten
+
+## 5. Observability: Metrik über Schwelle wird Incident (Regelmodell)
+CPU %            Wert  92 Schwelle  90 -> Incident anlegen
+Antwortzeit ms   Wert 180 Schwelle 500 -> ok
+
+## 6. Event Management: Rauschen reduzieren durch Korrelation (echte Gruppierung)
+db-01   CPU      3 Ereignisse -> 1 Alarm
+web-01  Antwort  1 Ereignisse -> 1 Alarm
+
+## 7. Integration Testing: Testfälle für Erfolg, Auth-Fehler, Ungültig (echte Prüfung)
+GET   /api/incident/INC1001                soll 200 ist 200 ok
+GET   /api/incident/INC1001 (ohne Token)   soll 401 ist 401 ok
+POST  /api/incident (leer)                 soll 400 ist 400 ok
+Hinweis: Die Ist-Werte stammen aus Schritt 1 und 3 (Testserver und Modell), nicht aus ServiceNow.
+
+## 8. Fehlerbehebung: Statuscodes den Ursachen zuordnen (Tabelle)
+400 Pflichtfeld oder Format falsch
+401 Token fehlt oder abgelaufen
+403 Rolle ohne Recht
+404 Pfad oder Datensatz unbekannt
+429 zu viele Aufrufe, später wiederholen

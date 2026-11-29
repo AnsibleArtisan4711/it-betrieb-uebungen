@@ -1,0 +1,37 @@
+
+## 1. Report Builder: Kennzahl sauber definieren (echte SQL-Abfrage)
+Definition: Incidents je Zustand, Zeitraum alle Daten, nur Prio 1-3
+Closed        7
+In Progress  14
+New           6
+Resolved     26
+
+## 2. Dashboards: Kennzahlen für Betrieb und Management (echte Auswertung)
+Offen: 22 | Gelöst: 38
+
+## 3. Performance Analytics: Trend je Woche und Veränderung zur Vorwoche (echte Rechnung auf erfundenen Zahlen)
+KW 44  14 
+KW 45  17 (+3 zur Vorwoche)
+KW 46  12 (-5 zur Vorwoche)
+KW 47   9 (-3 zur Vorwoche)
+
+## 4. Operative Kennzahlen: mittlere Lösungszeit und Wiedereröffnungen (echte SQL-Abfrage)
+Ø Lösungszeit: 1140 Min
+Wiedereröffnet: 16 von 60
+
+## 5. SLA-Reporting: Erfüllung je Gruppe (echte SQL-Abfrage)
+Anwendungen     8 gelöst,  4 innerhalb 1440 Min (50 %)
+Datenbank      10 gelöst,  7 innerhalb 1440 Min (70 %)
+Netzwerk       10 gelöst,  6 innerhalb 1440 Min (60 %)
+Service Desk   10 gelöst,  7 innerhalb 1440 Min (70 %)
+
+## 6. Service Reviews: Entscheidungsprotokoll mit Verantwortlichen (Vorlage)
+1. Artikel für VPN schreiben      Verantwortlich anna  bis 2026-12-10
+2. Eskalationsstufe 2 anpassen    Verantwortlich ben   bis 2026-12-17
+
+## 7. Datenqualität für Berichte: Pflichtfelder zählen (echte Prüfung)
+Incidents ohne Kategorie: 0
+Gelöst ohne Lösungszeit: 0
+
+## 8. Storytelling: Median und 90. Perzentil statt Mittelwert (echte Berechnung)
+Median 1145 Min, 90. Perzentil 1883 Min (38 Werte), Mittelwert 1140 Min

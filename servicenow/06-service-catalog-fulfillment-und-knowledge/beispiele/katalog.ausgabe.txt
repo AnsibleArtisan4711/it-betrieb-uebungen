@@ -1,0 +1,39 @@
+
+## 1. Catalog Item Design: Variablen und Validierung (echte Prüfung)
+E-Mail        anna@lab.example   -> gültig
+E-Mail        anna@              -> ungültig
+Kostenstelle  KS-1234            -> gültig
+Kostenstelle  1234               -> ungültig
+
+## 2. Request Fulfillment: Aufgaben je Zeile der Anfrage (Modell)
+RITM1 -> 3 Aufgaben: Genehmigung, Konto, Zugang
+RITM2 -> 2 Aufgaben: Bestellung, Auslieferung
+
+## 3. Approvals: Regeln für Genehmiger (Modell)
+Standard-Software      -> Vorgesetzter
+Zugang Finanzsystem    -> Vorgesetzter und Datenverantwortlicher
+Passwort-Reset         -> keine
+
+## 4. Knowledge: Artikel mit Prüffrist (echte Datumsprüfung)
+VPN einrichten          40 Tage seit Prüfung 
+Drucker hinzufügen     420 Tage seit Prüfung -> veraltet (> 180 Tage)
+Passwort zurücksetzen  150 Tage seit Prüfung 
+
+## 5. Deflection: Anteil geholfener Aufrufe (echte Rechnung)
+VPN einrichten         300 Aufrufe, 240 geholfen -> 80 %
+Drucker hinzufügen     100 Aufrufe,  20 geholfen -> 20 %
+Passwort zurücksetzen    0 Aufrufe,   0 geholfen -> nicht messbar
+
+## 6. Virtual Agent: Absicht erkennen und übergeben (Regelmodell, kein Sprachmodell)
+Passwort vergessen   -> Artikel Passwort zurücksetzen anbieten
+VPN geht nicht       -> Artikel VPN einrichten anbieten
+Drucker brennt       -> an einen Agenten übergeben
+
+## 7. Service Offerings: Angebot, Ziel und Kopplung an SLAs (Tabelle)
+Standard-Support   1440 Min Lösung
+Premium-Support    240 Min Lösung
+
+## 8. Fehlerbilder: zu komplexe Kataloge erkennen (echte Zählung)
+Hardware            6 Variablen
+Sonderbestellung   22 Variablen -> zu komplex, aufteilen
+Zugang              4 Variablen

@@ -1,0 +1,44 @@
+
+## 1. Plattform und Produkte: Anforderung dem Einsatzszenario zuordnen (Regelmodell)
+Störungen und Anfragen bearbeiten             -> ITSM
+Infrastruktur überwachen, Ereignisse bündeln  -> ITOM
+Personalanfragen mit Fallakten                -> Mitarbeiter-Workflows (ESM)
+Einmaliges Tool für Zeiterfassung             -> Spezialtool prüfen
+
+## 2. Grundbegriffe: Tabelle, Datensatz, Feld, sys_id (echt aus SQLite)
+Tabellen: ['cmdb_ci', 'cmdb_rel', 'incident']
+Felder von incident: ['number', 'prio', 'state', 'grp', 'category', 'ci', 'kanal', 'reopen', 'loesung_min', 'antwort_min']
+Datensätze incident: 60
+sys_id-Muster (zufällig erzeugt, 32 Zeichen): 32
+
+## 3. Service Value und Stakeholder: Nutzen, Kosten und Risiko verrechnen (Rechnung)
+Self-Service-Portal                Nutzen 120 - Kosten  40 - Risiko  20 =   60
+Eigenentwicklung Sonderformular    Nutzen  30 - Kosten  50 - Risiko  25 =  -45
+
+## 4. Prozesslandkarte: Incidents nach Zustand und Kategorie zählen (echte SQL-Abfrage)
+Closed        8
+In Progress  14
+New           8
+Resolved     30
+Kategorien: {'Datenbank': 10, 'Hardware': 13, 'Netzwerk': 13, 'Software': 14, 'Zugang': 10}
+
+## 5. Daten und Konfiguration: Änderungsvorschläge nach Upgrade-Fähigkeit bewerten (Regelmodell)
+Feld im Formular ausblenden (UI Policy)        -> Konfiguration, upgrade-sicher
+Skript direkt in Standard-Tabellenlogik ändern -> Custom Code, Upgrade-Risiko
+Neue Auswahlliste anlegen                      -> Konfiguration, upgrade-sicher
+
+## 6. Arbeitsweise und Rollen: Entscheidungspfad als Tabelle (RACI-Auszug)
+Neue Tabelle anlegen     R: Developer       A: Platform Owner
+Prozessregel ändern      R: Admin           A: Process Owner
+Upgrade freigeben        R: Platform Owner  A: Design Authority
+
+## 7. Terminologie-Standards: Namen von Tabellen und Feldern prüfen (echte Prüfung)
+u_hr_fall          -> ok
+u_HR Fall          -> entspricht nicht dem Muster
+x_firma_app_task   -> ok
+Test1              -> entspricht nicht dem Muster
+
+## 8. Anti-Patterns: Warnzeichen an Kennzahlen erkennen (echte Abfrage)
+Incidents ohne Gruppe: 0
+Incidents mit Priorität 1: 10 (Verteilung prüfen: zu viele Prio 1 deuten auf unklare Regeln)
+Wiedereröffnete Incidents: 16

@@ -1,0 +1,42 @@
+
+## 1. Instance-Typen: Umgebungen, Maskierung und Gates (Tabelle)
+Dev   Entwickeln   Daten: Testdaten
+Test  Prüfen       Daten: maskiert
+UAT   Abnahme      Daten: maskiert
+Prod  Betrieb      Daten: echt
+Promotion nur, wenn Gate erfüllt: Test bestanden und Freigabe vorhanden
+
+## 2. Architektur: Komponenten und Platzierung des MID Servers (Zuordnung)
+Application Node führt die Anwendung aus
+Datenbank        speichert Datensätze
+Search           Volltextsuche
+MID Server       im eigenen Netz, ruft nach außen zur Instanz (Modellannahme)
+
+## 3. Identity: Anmeldearten vergleichen (Regelmodell)
+Mitarbeiter              SSO mit MFA über Identity Provider
+Externer Dienstleister   SSO mit MFA, befristetes Konto
+Integrationskonto        kein interaktives Login, eigenes Konto mit Minimalrechten
+
+## 4. Konfigurationsmanagement: Update Sets auf Abhängigkeiten prüfen (echte Mengenprüfung)
+US-Formular  fehlt: ['Tabelle X']
+US-Regel     fehlt: ['Skript Y', 'Tabelle X']
+US-Tabelle   fehlt: -
+
+## 5. Release und Patch: Wartungsfenster und Kommunikation (Rechnung)
+Ankündigung  am 2027-01-02 (14 Tage vorher)
+Erinnerung   am 2027-01-13 (3 Tage vorher)
+Wartungsfenster am 2027-01-16 - Ausweichtermin 2027-01-23
+
+## 6. Skalierung und Performance: Abfragen nach Kosten ordnen (Rechnung)
+Liste mit Filter auf indiziertem Feld        Index nutzbar          schnell
+Liste mit Textsuche im Beschreibungsfeld     Index nicht nutzbar    langsam
+Skript, das je Datensatz abfragt (N+1)       5000 Einzelabfragen    langsam
+
+## 7. Logging und Diagnose: Fehlerzeilen aus einem Protokoll zählen (echte Auswertung)
+{'ERROR': 2, 'INFO': 2}
+Fehlerzeilen: ['2026-11-20 09:05 ERROR mid nicht erreichbar', '2026-11-20 09:10 ERROR rest 401']
+
+## 8. Betriebsrunbooks: Health Check mit Soll und Ist (echte Prüfung)
+Fehlgeschlagene Jobs     Soll 0 Ist 2 -> ABWEICHUNG
+MID Server verbunden     Soll 1 Ist 1 -> ok
+Backup jünger als 24 h   Soll 1 Ist 1 -> ok

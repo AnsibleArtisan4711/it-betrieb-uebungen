@@ -1,0 +1,40 @@
+
+## 1. Rollen und Gruppen: Gruppen gegen Soll-Rollen prüfen (echte Mengenprüfung)
+admin  zu viel: -
+itil   zu viel: ['admin']
+
+## 2. ACLs: Zugriff nach Rolle und Bedingung entscheiden (echtes Modell)
+('itil', 'incident', 'write') -> erlaubt
+('user', 'incident', 'read', 'anna', 'anna') -> erlaubt
+('user', 'incident', 'read', 'ben', 'anna') -> verweigert
+('itil', 'cmdb_ci', 'delete') -> verweigert
+
+## 3. Datenschutz: Felder mit Personenbezug erkennen (echte Mustersuche)
+Bitte Zugang für anna@lab.example        -> enthält Personenbezug
+Drucker im 2. Stock defekt               -> kein Muster
+Rückruf unter +49 30 1234567             -> enthält Personenbezug
+
+## 4. Audit: Änderungen je Person auswerten (echte Auswertung)
+{'anna': 2, 'ben': 1}
+Rollenänderungen: ['2026-11-20 anna rolle admin vergeben']
+
+## 5. Secure Configuration: Einstellungen gegen Soll (echte Prüfung)
+MFA für Admins   Soll an  Ist an  -> ok
+Gast-Zugriff     Soll aus Ist an  -> ABWEICHUNG
+Passwortlänge    Soll 14  Ist 8   -> ABWEICHUNG
+
+## 6. Governance-Standards: Namensmuster für Katalogeinträge (echte Prüfung)
+Zugang Finanzsystem    -> ok
+neu2                   -> entspricht nicht dem Muster
+Standard Software      -> ok
+
+## 7. Funktionstrennung: Entwickeln und Freigeben durch dieselbe Person (echte Prüfung)
+CHG1 Entwickler anna   Freigeber ben    -> ok
+CHG2 Entwickler clara  Freigeber clara  -> VERSTOSS
+
+## 8. Sicherheitsvorfall: Sofortmaßnahmen in Reihenfolge (Liste)
+1. Betroffene Konten sperren
+2. Zugangsdaten widerrufen
+3. Protokolle sichern
+4. Rollen prüfen
+5. Betroffene informieren (nach Vorgabe)

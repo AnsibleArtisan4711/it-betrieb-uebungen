@@ -1,0 +1,37 @@
+
+## 1. Business Rules: Reihenfolge Before, After, Async (Modell einer Ereigniskette)
+1 Before: Pflichtfeld prüfen
+2 Speichern
+3 After: Zugehörige Datensätze aktualisieren
+4 Async: E-Mail senden
+
+## 2. Script Includes: wiederverwendbare Funktion mit klarer Schnittstelle (echte Funktion in Python als Modell)
+True False
+
+## 3. Glide API: Abfragen sicher und ohne Abfrage je Datensatz (echter Vergleich)
+N+1: 61 Abfragen, einmal gezählt: 1 Abfrage, gleiches Ergebnis: True
+
+## 4. Client Scripts: Validierung bei Änderung eines Feldes (Modell)
+prio -> 1 : Hinweis: Auswirkung ist Pflicht
+prio -> 3 : keine Meldung
+
+## 5. UI Actions und Policies: Schaltfläche nur für berechtigte Zustände (echte Auswahl)
+New          Schaltfläche „Lösen“: sichtbar
+In Progress  Schaltfläche „Lösen“: sichtbar
+Resolved     Schaltfläche „Lösen“: verborgen
+Closed       Schaltfläche „Lösen“: verborgen
+
+## 6. Scoped Apps: Namensraum und Tabellenpräfix prüfen (echte Prüfung)
+x_firma_hr_fall      -> im App-Namensraum
+u_fall               -> außerhalb
+x_firma_hr_aufgabe   -> im App-Namensraum
+incident             -> außerhalb
+
+## 7. Source Control: Branch und Review als Regeln (Modell)
+ - Branch feature/sla anlegen
+ - Änderung committen
+ - Review durch zweite Person
+ - Zusammenführen und Promotion
+
+## 8. Testing und Code Quality: Testfälle und Abdeckung (echte Rechnung)
+Tests bestanden: 2 von 3 (67 %)
