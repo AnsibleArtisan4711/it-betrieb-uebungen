@@ -24,6 +24,8 @@ Homelab, Betrieb, Dokumentation und Unternehmensgründung. Alles auf Deutsch. Je
 | [projektmanagement-fuer-administratoren](projektmanagement-fuer-administratoren/) | Übungsreihe | Projektmanagement klassisch und agil mit Fallstudien Server-Migration und Client-Rollout, ohne Labor (P51), 8 Module, 34,5 Stunden |
 | [it-englisch-fuer-administratoren](it-englisch-fuer-administratoren/) | Übungsreihe | Fachenglisch für die IT-Administration: Wortschatz, Dokumentation, Tickets, Telefonate, Berichte, ohne Labor (P52), 8 Module, 34,5 Stunden |
 | [bewerbungstraining-fuer-it-berufe](bewerbungstraining-fuer-it-berufe/) | Übungsreihe | Bewerbung, Vorstellungsgespräch und Jobsuche für IT-Berufe mit erfundener Beispielperson, ohne Labor (P73), 8 Module, 36 Stunden, keine Rechtsberatung |
+| [jira-service-management](jira-service-management/) | Übungsreihe | Jira Service Management (N33): ITSM-Grundlagen, Projekte und Rollen, Portal, SLAs und Automatisierung, Wissen, Incident, Change, Assets, Reporting, Integrationen, Governance und Betrieb, 12 Module, 87 Unterrichtseinheiten; Python- und SQLite-Modelle mit erfundenen Tickets, nichts auf Jira ausgeführt |
+| [servicenow](servicenow/) | Übungsreihe | ServiceNow (N34): Plattform und ITSM-Einordnung, Instanz und Architektur, CMDB, Oberflächen, ITSM-Kernprozesse, Katalog und Knowledge, Flow Designer, Scripting, Security, Integrationen, Reporting, Updates und BCDR, 12 Module, 92 Unterrichtseinheiten; Python- und SQLite-Modelle mit erfundenen Daten, nichts auf ServiceNow ausgeführt |
 
 ## Lizenz
 
