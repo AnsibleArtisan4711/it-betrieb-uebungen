@@ -1,0 +1,35 @@
+
+## 1. SLA-Reporting: Erfüllung je Priorität (echte SQL-Abfrage)
+Highest  Ziel  240 Min: 1 von 7 erfüllt (14 %)
+High     Ziel  480 Min: 2 von 9 erfüllt (22 %)
+Medium   Ziel 1440 Min: 6 von 19 erfüllt (32 %)
+Low      Ziel 2880 Min: 10 von 10 erfüllt (100 %)
+
+## 2. Dashboards: Kennzahlen für eine Übersicht berechnen (echte Auswertung)
+Offen/in Arbeit: 15
+Gelöst/geschlossen: 45
+
+## 3. Trend und Pareto: Kategorien nach Häufigkeit mit kumuliertem Anteil (echte Rechnung)
+VPN        15  kumuliert  25 %
+Drucker    14  kumuliert  48 %
+Hardware   13  kumuliert  70 %
+Zugang     10  kumuliert  87 %
+Software    8  kumuliert 100 %
+
+## 4. CSAT und Erleben: Mittelwert und Verteilung (echte SQL-Abfrage)
+Ø CSAT 2.82 aus 45 Bewertungen
+Verteilung: {1: 9, 2: 9, 3: 15, 4: 5, 5: 7}
+
+## 5. Operative Kennzahlen: mittlere Antwortzeit je Team (echte SQL-Abfrage)
+Anwendungen    Ø erste Antwort 142 Min
+Netzwerk       Ø erste Antwort 136 Min
+Service Desk   Ø erste Antwort 105 Min
+
+## 6. Service Reviews: Gesprächsvorlage aus Kennzahlen erzeugen (echter Text)
+Review-Vorlage: 60 Tickets im Zeitraum; Ø CSAT 2.82; Themen: Häufigste Kategorie prüfen, SLA-Verfehlungen besprechen.
+
+## 7. Datenqualität für Berichte: fehlende Werte zählen (echte Prüfung)
+Gelöst ohne CSAT: 0 | Offen mit Lösungszeit: 0
+
+## 8. Erweiterte Analysen: Perzentil der Lösungszeit (echte Berechnung)
+Median 1377 Min, 90. Perzentil 2851 Min (45 Werte)

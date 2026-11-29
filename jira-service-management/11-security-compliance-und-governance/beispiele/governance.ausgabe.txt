@@ -1,0 +1,39 @@
+
+## 1. Berechtigungskonzept: Gruppen-Rollen-Zuordnung auf Überberechtigung prüfen (echte Mengenprüfung)
+agents   zu viel: ['Administrator']
+admins   zu viel: -
+
+## 2. Daten- und Datenschutz: Felder mit Personenbezug erkennen (echte Mustersuche)
+Bitte VPN für anna@lab.example freischalten    -> enthält Personenbezug (E-Mail/Telefon)
+Drucker im 2. Stock defekt                     -> kein Muster gefunden
+Rückruf unter +49 30 1234567                   -> enthält Personenbezug (E-Mail/Telefon)
+
+## 3. Audit und Nachweise: Änderungen aus einem Protokoll auswerten (echte Auswertung)
+Änderungen je Person: {'anna': 2, 'ben': 1}
+Zu Administratorgruppe: ['2026-11-21 anna Benutzer zu Gruppe hinzugefügt admins']
+
+## 4. Härtung: Einstellungen gegen Soll vergleichen (echte Prüfung)
+MFA für Administratoren        ok
+Anonyme Portalanfragen         ABWEICHUNG
+API-Token Laufzeit begrenzt    ABWEICHUNG
+
+## 5. Governance-Standards: Namensmuster für Projekte und Gruppen prüfen (echte Prüfung)
+SD-IT-Service  -> ok
+test123        -> entspricht nicht dem Muster
+HR-Anfragen    -> ok
+
+## 6. Compliance-Kontrollen: Kontrollen und Nachweise zuordnen (Tabelle)
+Änderungen sind genehmigt      -> Änderungsprotokoll
+Zugriffe werden überprüft      -> Review-Protokoll
+Aufbewahrung geregelt          -> Löschkonzept
+
+## 7. Risikomanagement: Risiko aus Wahrscheinlichkeit mal Auswirkung (Rechnung)
+Token im Chat veröffentlicht   W=3 A=4 -> 12
+Portal ohne Spamschutz         W=2 A=2 -> 4
+
+## 8. Sicherheitsvorfall im Ticketsystem: Sofortmaßnahmen in Reihenfolge (Liste)
+1. Betroffene Konten sperren
+2. Token widerrufen
+3. Zugriffsprotokoll sichern
+4. Berechtigungen prüfen
+5. Betroffene informieren (nach Vorgabe)

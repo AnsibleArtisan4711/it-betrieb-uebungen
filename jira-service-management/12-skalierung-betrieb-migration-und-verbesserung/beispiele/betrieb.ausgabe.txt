@@ -1,0 +1,31 @@
+
+## 1. Skalierung: Last je Agent und Queue (echte Rechnung auf erfundenen Tickets)
+Anwendungen     4 offene Tickets bei 2 Agents -> 2.0 je Agent
+Netzwerk        4 offene Tickets bei 2 Agents -> 2.0 je Agent
+Service Desk    7 offene Tickets bei 2 Agents -> 3.5 je Agent
+
+## 2. Betriebsprozesse: wiederkehrende Aufgaben mit Rhythmus (Tabelle)
+Queue-Review               wöchentlich
+Rechte-Review              vierteljährlich
+Automation-Regeln prüfen   halbjährlich
+
+## 3. Migration: Datenmengen und Dauer schätzen (Rechnung)
+120000 Tickets bei 2000 je Stunde -> 60 Stunden Importzeit (erfundene Rate)
+
+## 4. Performance und Limits: Auslastung der Automationsregeln (Modell)
+Regel A   1200 Ausführungen/Monat -> prüfen (hohe Last)
+Regel B     40 Ausführungen/Monat 
+
+## 5. BCDR: Sicherung und Wiederherstellung - RPO und RTO (Rechnung)
+Sicherung alle 24 h -> RPO bis 24 h; Wiederherstellung 6 h -> RTO 6 h; Anforderung RPO 4 h: LÜCKE
+
+## 6. Kostensteuerung: Lizenzen je Rolle und ungenutzte Plätze (Rechnung)
+Agent-Lizenzen 40, aktiv 31 -> 9 ungenutzt = 180 EUR/Monat bei 20 EUR (erfundener Preis)
+
+## 7. Kontinuierliche Verbesserung: Maßnahmen nach Wirkung ordnen (echte Sortierung)
+Artikel für Top-3-Themen       Wirkung 8 Aufwand 2 -> 4.0
+SLA-Vorlagen vereinheitlichen  Wirkung 5 Aufwand 3 -> 1.7
+Portal neu gestalten           Wirkung 7 Aufwand 8 -> 0.9
+
+## 8. Fehlersuche im Betrieb: Warteschlange wächst - Prüfreihenfolge (Programm)
+Ursache: Agents verfügbar nicht erfüllt

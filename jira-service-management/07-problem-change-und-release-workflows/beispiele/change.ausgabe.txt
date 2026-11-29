@@ -1,0 +1,28 @@
+
+## 1. Problem-Workflow: Incidents zu Problemen bündeln (echte Gruppierung auf erfundenen Tickets)
+Kategorie VPN        7 Incidents -> Problem-Ticket zur Ursachenanalyse
+Kategorie Hardware   5 Incidents -> Problem-Ticket zur Ursachenanalyse
+
+## 2. Change Enablement: Änderungsarten nach Risiko (Zuordnung)
+Passwort-Reset-Vorlage ändern            Standard-Change (vorab genehmigt)
+Firewall-Regel ändern                    Normal-Change (Bewertung nötig)
+Dienst ausgefallen, Korrektur sofort     Emergency-Change
+
+## 3. Genehmigungen und CAB: Quorum und Entscheidung (echte Auszählung)
+Stimmen: {'Netzwerk': 'ja', 'Sicherheit': 'ja', 'Betrieb': 'nein'} -> 2 von 3 ja: genehmigt (Mehrheit)
+
+## 4. Änderungskalender: Konflikte zwischen Änderungen finden (echte Überlappungsprüfung)
+Konflikt: CHG-1 und CHG-2 betreffen beide Mail im selben Zeitfenster
+
+## 5. Release und Deployment: Abhängigkeiten zu einer Reihenfolge ordnen (echte Sortierung)
+Deployment-Reihenfolge: Datenbank -> Anwendung -> Webserver
+
+## 6. Risikoanalyse: Punkte aus Auswirkung, Wahrscheinlichkeit und Rückfall (Rechnung)
+Firewall-Regel  Punkte  8 -> Teamleitung genügt
+DB-Update       Punkte 20 -> CAB nötig
+
+## 7. Emergency Changes: nachträgliche Genehmigung mit Frist (echte Datumsprüfung)
+Notänderung am 2026-11-20 - nachträgliche Freigabe bis 2026-11-23 -> ÜBERFÄLLIG
+
+## 8. Reporting: Erfolgsquote und Notfalländerungen (Rechnung)
+Änderungen 48, davon fehlgeschlagen 6 (12.5 %), Notfalländerungen 4 (8.3 %)

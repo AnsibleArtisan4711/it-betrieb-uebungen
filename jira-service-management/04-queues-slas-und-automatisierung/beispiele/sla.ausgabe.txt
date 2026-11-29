@@ -1,0 +1,30 @@
+
+## 1. Queues: Filterlogik als SQL (JQL-Text nur zur Anschauung, nicht ausgeführt)
+JQL (nicht ausgeführt): project = SD AND status in (Open, "In Progress") AND priority in (Highest, High) ORDER BY priority DESC
+Treffer der Queue: 8
+
+## 2. SLA-Grundlagen: Zeit bis zur ersten Antwort gegen Ziel (echte Auswertung)
+Erste-Antwort-Ziele verfehlt: 32 von 60 (53 %)
+
+## 3. SLA für Requests und Incidents: unterschiedliche Ziele und Erfüllung (echte SQL-Abfrage)
+Incident         Ziel  480 Min, erfüllt 3 von 17 (18 %)
+Service request  Ziel 1440 Min, erfüllt 11 von 20 (55 %)
+
+## 4. Automation Rules: Regel Auslöser, Bedingung, Aktion als Funktion (Modell)
+{'prio': 'Highest', 'team': 'Service Desk'} -> Team auf Netzwerk setzen und Teamleitung benachrichtigen
+{'prio': 'Low', 'team': 'Service Desk'} -> keine Aktion
+
+## 5. Eskalationen: Stufen nach Zeit ohne Reaktion (Rechnung)
+ 20 Min ohne Antwort -> keine Eskalation
+ 50 Min ohne Antwort -> Stufe 1: Agent erinnern
+130 Min ohne Antwort -> Stufe 3: Service-Owner
+
+## 6. Vorlagen und Makros: Textbausteine mit Platzhaltern füllen (echte Ersetzung)
+Hallo Anna, Ihre Anfrage SD-7 wurde bearbeitet. Bitte bestätigen Sie die Lösung.
+
+## 7. Quality Gates: Lösung nur mit Pflichtangaben abschließen (Prüfung)
+SD-1 -> abschließbar
+SD-2 -> gesperrt: Lösungstext fehlt
+
+## 8. Fehlerbehebung: SLA-Uhr läuft nicht - Prüfreihenfolge (Programm)
+Ursache: Kalender zugewiesen nicht erfüllt

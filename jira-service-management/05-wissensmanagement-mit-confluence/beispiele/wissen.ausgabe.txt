@@ -1,0 +1,36 @@
+
+## 1. Kopplung: Ticketkategorien mit Artikeln verbinden (echte Zuordnung)
+VPN       -> Artikel vorhanden
+Drucker   -> Artikel vorhanden
+Hardware  -> KEIN Artikel
+
+## 2. Artikel-Lebenszyklus: Zustände und Prüffrist (echte Datumsprüfung)
+VPN einrichten           veröffentlicht   59 Tage seit Prüfung 
+Drucker hinzufügen       veröffentlicht  683 Tage seit Prüfung -> veraltet (>180 Tage)
+Passwort zurücksetzen    Entwurf          19 Tage seit Prüfung 
+Zugang beantragen        veröffentlicht   70 Tage seit Prüfung 
+
+## 3. Arbeitsweise nach dem Prinzip „Wissen im Arbeitsfluss“: Artikel aus gelösten Tickets ableiten (Rechnung)
+Kategorie VPN        11 gelöste Tickets -> Artikel anlegen
+Kategorie Drucker     9 gelöste Tickets -> Artikel anlegen
+Kategorie Hardware    9 gelöste Tickets -> Artikel anlegen
+
+## 4. Verlinkung aus Tickets: Anteil der Tickets mit Artikel (Rechnung)
+Tickets mit verknüpftem Artikel: 18 von 60 = 30 % (erfundene Zahl)
+
+## 5. Runbooks und SOPs: Pflichtabschnitte prüfen (echte Prüfung)
+Fehlt: ['Voraussetzungen', 'Rückfall', 'Verantwortlich']
+
+## 6. Suche und Taxonomie: Treffer nach Schlagwort (echte Suche)
+vpn       -> ['K1']
+passwort  -> ['K3']
+laptop    -> keine Treffer (Artikel fehlt oder Titel anders)
+
+## 7. Deflection-Reporting: Anteil der Aufrufe, die ein Ticket verhindert haben (echte Rechnung)
+VPN einrichten            320 Aufrufe,  260 „geholfen“ -> 81 %
+Drucker hinzufügen         90 Aufrufe,   20 „geholfen“ -> 22 %
+Passwort zurücksetzen       0 Aufrufe,    0 „geholfen“ -> nicht messbar
+Zugang beantragen         150 Aufrufe,  120 „geholfen“ -> 80 %
+
+## 8. Wissensqualität: Artikel mit schwacher Wirkung finden (echte Auswertung)
+Überarbeiten: Drucker hinzufügen (Wirkung unter 50 %)

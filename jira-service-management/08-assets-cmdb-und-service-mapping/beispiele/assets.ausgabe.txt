@@ -1,0 +1,30 @@
+
+## 1. Assets-Grundlagen: Objekttypen und Attribute aus einer CSV lesen (echt)
+Objekte: 5 | Typen: {'Laptop': 3, 'Server': 2}
+
+## 2. Beziehungen: Auswirkung eines Ausfalls entlang der Kanten (echte Graphensuche)
+Fällt SRV-DB aus, sind betroffen: ['Dienst Webshop', 'SRV-WEB']
+
+## 3. Import und Synchronisation: Datensätze mit Schlüssel abgleichen (echt)
+neu: ['LAP-03']
+entfallen: ['LAP-02', 'SRV-DB', 'SRV-WEB']
+
+## 4. Datenqualität: Duplikate und leere Pflichtfelder (echte Prüfung)
+Doppelte Namen: ['LAP-01']
+Ohne Besitzer: ['LAP-02']
+
+## 5. Assets in Tickets: Ticket mit betroffenem Asset verknüpfen (Modell)
+SD-5 -> Asset LAP-02
+SD-9 -> Asset SRV-WEB
+
+## 6. Service Mapping: Dienst und seine Komponenten (echte Gruppierung)
+Webshop  hängt an 2 Komponente(n): SRV-WEB, SRV-DB
+Mail     hängt an 1 Komponente(n): SRV-MX
+
+## 7. Sicherheit für Assets: Zugriffsrechte auf Objekttypen (Modell)
+Agent          lesen
+Asset-Manager  lesen, ändern
+Administrator  alles
+
+## 8. Fehlersuche: Asset nicht gefunden - Prüfreihenfolge (Programm)
+Ursache: Importlauf erfolgreich nicht erfüllt

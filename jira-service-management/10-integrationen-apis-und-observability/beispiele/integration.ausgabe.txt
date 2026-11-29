@@ -1,0 +1,36 @@
+
+## 1. Integrationsmuster: Punkt-zu-Punkt, Webhook, Ereignis (Zuordnung)
+Punkt-zu-Punkt   zwei Systeme direkt gekoppelt
+Webhook          Sender ruft Empfänger bei Ereignis auf
+Ereignisbus      viele Sender und Empfänger entkoppelt
+
+## 2. REST-Grundlagen: Ticket lesen mit und ohne Token (lokaler Testserver)
+(200, {'key': 'SD-1', 'status': 'Open', 'summary': 'VPN geht nicht'})
+(401, {'fehler': 'nicht angemeldet'})
+(404, {'fehler': 'unbekannt'})
+
+## 3. Webhooks und Automation: Ticket per POST anlegen, Fehlerfall ohne Pflichtfeld (lokaler Testserver)
+(201, {'key': 'SD-2', 'status': 'Open', 'summary': 'Drucker offline'})
+(400, {'fehler': 'summary fehlt'})
+
+## 4. ChatOps: Chatbefehl in einen API-Aufruf übersetzen (echte Textauswertung)
+/ticket SD-1 -> (200, {'key': 'SD-1', 'status': 'Open', 'summary': 'VPN geht nicht'})
+
+## 5. Observability: Metriken mit Schwellen zu Tickets machen (Regelmodell)
+CPU %           Wert   92 Schwelle   90 -> Ticket anlegen
+Antwortzeit ms  Wert  180 Schwelle  500 -> ok
+
+## 6. Event-Management: doppelte Ereignisse entfernen (echte Deduplikation)
+3 Ereignisse -> 2 Tickets [('db-01', 'CPU'), ('web-01', 'Antwort')]
+
+## 7. Integrationen testen: Testfälle für Erfolg, Auth-Fehler und Ungültig (echte Prüfung)
+GET   /api/ticket/SD-1   soll 200 ist 200 ok
+GET   /api/ticket/SD-1   soll 401 ist 401 ok
+POST  /api/ticket        soll 400 ist 400 ok
+
+## 8. Fehlerbehebung: Statuscodes den Ursachen zuordnen (Tabelle)
+400 Pflichtfeld oder Format falsch
+401 Token fehlt oder abgelaufen
+403 Token ohne Berechtigung
+404 Pfad oder Objekt unbekannt
+429 zu viele Aufrufe, später wiederholen

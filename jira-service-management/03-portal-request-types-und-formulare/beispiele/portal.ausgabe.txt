@@ -1,0 +1,43 @@
+
+## 1. Portal-UX: Anzahl Klicks bis zur Anfrage je Pfad (Rechnung)
+Suche nach Stichwort               2 Klicks 
+Gruppe -> Request Type             3 Klicks 
+Alles auf einer Seite (40 Typen)   1 Klicks -> aber unübersichtlich
+
+## 2. Request Types: Kategorien mit Ticketzahl auswerten (echte SQL-Abfrage)
+Drucker     8 Anfragen
+VPN         6 Anfragen
+Hardware    5 Anfragen
+Zugang      5 Anfragen
+Software    3 Anfragen
+
+## 3. Felder und Validierung: Eingaben gegen Regeln prüfen (echte Prüfung)
+E-Mail          anna@lab.example   -> gültig
+E-Mail          anna@              -> ungültig
+Inventarnummer  INV-12345          -> gültig
+Inventarnummer  12345              -> ungültig
+
+## 4. Forms: Pflichtfelder und bedingte Felder (Modell)
+Hardware   -> ['Beschreibung', 'Inventarnummer', 'Standort']
+Zugang     -> ['Beschreibung', 'Vorgesetzter']
+Sonstiges  -> ['Beschreibung']
+
+## 5. Organisationen und Kunden: Tickets je Organisation (echte SQL-Abfrage)
+Beispiel GmbH  23 Tickets
+Muster AG      18 Tickets
+Test KG        19 Tickets
+
+## 6. Genehmigungen: Genehmiger und Ablauf bei Ablehnung (Modell)
+Zugang zu Finanzsystem     -> Vorgesetzter + Datenverantwortlicher
+Standard-Software          -> Teamleitung
+Passwort-Reset             -> keine Genehmigung
+Ablehnung: Status „Declined“, Kunde wird informiert (Modell).
+
+## 7. Anhänge und personenbezogene Daten: Dateiendung und Größe prüfen (echte Prüfung)
+screenshot.png     2 MB -> ok
+daten.exe          1 MB -> ABGELEHNT (Endung)
+log.txt           25 MB -> ABGELEHNT (Größe)
+
+## 8. Portal-Analytics: Abbrüche und häufigste Anfragen (Rechnung)
+Portal geöffnet        -> Request Type gewählt    64 % bleiben
+Request Type gewählt   -> Formular abgeschickt    75 % bleiben

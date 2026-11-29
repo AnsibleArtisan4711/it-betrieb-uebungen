@@ -1,0 +1,39 @@
+
+## 1. Projekt anlegen: Konfigurationsdokument auf Pflichtangaben prüfen (echte Prüfung eines JSON-Dokuments)
+name     ok
+key      ok
+vorlage  ok
+kanal    ok
+lead     FEHLT
+
+## 2. Rollenmodell: Agent, Kunde, Administrator - Aufgaben je Rolle (Zuordnung)
+Kunde          Anfrage stellen, eigene Anfragen sehen
+Agent          Anfragen bearbeiten, Queues sehen
+Administrator  Workflow ändern, Berechtigungen ändern
+
+## 3. Berechtigungen: Rollen-Rechte-Matrix gegen Least Privilege prüfen (echte Mengenprüfung)
+Agent          zu viel: ['löschen']
+Administrator  zu viel: -
+
+## 4. Benachrichtigungen und E-Mail-Kanal: Ereignis nach Empfänger und Schwere filtern (Modell)
+Ticket erstellt    -> Kunde, Team
+Kommentar intern   -> nur Agents
+SLA verletzt       -> Teamleitung
+
+## 5. Branding und Portalstruktur: Gruppen und Anzahl Request Types (echte Zählung)
+Zugang    2 Request Types -> Gruppe sinnvoll
+Hardware  3 Request Types -> Gruppe sinnvoll
+Software  1 Request Types -> mit anderer Gruppe zusammenlegen
+
+## 6. Schemata: wiederverwendete Schemata zwischen Projekten und Änderungswirkung (Modell)
+Berechtigungsschema A    genutzt von ['SD', 'HR'] -> Änderung wirkt auf 2 Projekt(e)
+Workflowschema B         genutzt von ['SD'] -> Änderung wirkt auf 1 Projekt(e)
+
+## 7. Operating Model: Zuständigkeiten Eigentümer, Teamleitung, Administration (RACI-Auszug)
+Workflow ändern    Administration R, Service-Owner A
+SLA festlegen      Service-Owner R/A, Teamleitung C
+Queue pflegen      Teamleitung R/A
+
+## 8. Fehlersuche Setup: Kunde sieht Request Type nicht - Prüfreihenfolge (Programm)
+{'pub': True, 'gruppe': False, 'kunde': True, 'perm': True} -> Ursache: Portalgruppe zugewiesen nicht erfüllt
+{'pub': True, 'gruppe': True, 'kunde': False, 'perm': True} -> Ursache: Kunde im Projekt oder offenes Portal nicht erfüllt

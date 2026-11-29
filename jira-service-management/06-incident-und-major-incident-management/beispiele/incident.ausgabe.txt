@@ -1,0 +1,39 @@
+
+## 1. Incident-Workflow: erlaubte Statusübergänge als Tabelle prüfen (echte Prüfung)
+Open         -> In Progress  erlaubt
+Open         -> Closed       nicht erlaubt
+Resolved     -> Closed       erlaubt
+
+## 2. Priorisierung: Matrix aus Auswirkung und Dringlichkeit (echte Berechnung)
+Auswirkung hoch    Dringlichkeit hoch    -> Highest
+Auswirkung hoch    Dringlichkeit mittel  -> High
+Auswirkung mittel  Dringlichkeit mittel  -> Medium
+Auswirkung niedrig Dringlichkeit niedrig -> Low
+
+## 3. Major Incident: Rollen und Aufgaben (Zuordnung)
+Incident Manager     koordiniert, entscheidet
+Technischer Leiter   führt die Analyse
+Kommunikation        informiert Betroffene
+Protokollant         hält die Zeitlinie fest
+
+## 4. Kommunikation: Status-Updates im festen Takt (Rechnung)
+Highest  Update alle 30 Minuten -> 8 Updates in 4 Stunden
+High     Update alle 60 Minuten -> 4 Updates in 4 Stunden
+
+## 5. Swarming: Beteiligte und Wartezeit (Modell)
+Ohne Swarming: 3 Übergaben x 45 Min Wartezeit = 135 Min; mit Swarming: gemeinsamer Kanal, Wartezeit 10 Min.
+
+## 6. Monitoring-Ereignisse: doppelte Alarme zu einem Incident verdichten (echte Gruppierung)
+db-01   CPU hoch         5 Ereignisse -> 1 Incident
+web-02  Antwort langsam  2 Ereignisse -> 1 Incident
+
+## 7. Post-Incident-Review: Zeitlinie und Maßnahmen (echte Dauerberechnung)
+Zeit bis Erkennung 12 Min; bis Behebung 100 Min
+  09:00 Alarm
+  09:12 Incident angelegt
+  10:05 Ursache gefunden
+  10:40 Behoben
+
+## 8. Known Errors: wiederkehrende Ursachen mit Workaround (echte Zählung)
+VPN         7 Incidents -> Known Error mit Workaround anlegen
+Hardware    5 Incidents -> Known Error mit Workaround anlegen

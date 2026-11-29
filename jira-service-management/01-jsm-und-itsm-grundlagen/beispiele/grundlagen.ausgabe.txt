@@ -1,0 +1,38 @@
+
+## 1. Positionierung: Anforderungen dem passenden Werkzeug zuordnen (Regelmodell)
+Kunden melden Störungen über ein Portal    -> Service-Management-Projekt
+Entwickler planen einen Sprint             -> Software-Projekt
+Personalabteilung bearbeitet Anfragen      -> Service-Projekt (HR-Vorlage)
+Interne Aufgabenliste ohne Kunden          -> Business-Projekt
+
+## 2. Grundbegriffe: Tickets nach Typ zählen und Incident, Request, Problem, Change abgrenzen (echte SQL-Abfrage)
+Change            5
+Incident         23
+Problem           5
+Service request  27
+
+## 3. Bausteine: Portal, Queue, SLA und Automation in einer Kette (Beschreibung des Datenflusses)
+Kunde -> Portal (Request Type) -> Ticket -> Queue (Filter) -> SLA-Uhr -> Automation (Regel) -> Bearbeitung -> Lösung -> CSAT
+
+## 4. Service Value: Erwartungen an Ergebnisse messen (echte Rechnung: Anteil gelöst, mittlere Lösungszeit)
+Tickets 60, gelöst 45 (75 %), mittlere Lösungszeit 1507 Minuten (25.1 Stunden)
+
+## 5. Datenmodell: Issue-Typen, Status und Felder als Schema anzeigen (echt aus SQLite)
+Spalten: key, typ, prio, status, team, org, kategorie, antwort_min, loesung_min, csat
+Status: ['Closed', 'In Progress', 'Open', 'Resolved']
+
+## 6. Cloud-Grundlagen: Abgrenzung der Verantwortung zwischen Anbieter und Kunde (Zuordnung)
+Betrieb der Plattform und Updates                Anbieter (Modellannahme, nicht geprüft)
+Konfiguration von Projekten, Rollen, Workflows   Kunde (Modellannahme, nicht geprüft)
+Benutzer und Gruppen verwalten                   Kunde (Modellannahme, nicht geprüft)
+Zugriff und Datenklassifizierung                 Kunde (Modellannahme, nicht geprüft)
+
+## 7. Terminologie: Namensstandard für Request Types und Queues prüfen (echte Prüfung)
+Zugang beantragen      -> ok
+zugang                 -> entspricht nicht dem Muster (Großschreibung, 6 bis 41 Zeichen)
+VPN-Problem melden     -> ok
+neu 2                  -> entspricht nicht dem Muster (Großschreibung, 6 bis 41 Zeichen)
+
+## 8. Anti-Patterns: typische Fehler an Kennzahlen erkennen (echte Abfrage)
+Tickets ohne Team-Zuordnung: 0
+Incidents mit Priorität Low: 5 (prüfen, ob Priorität zur Auswirkung passt)
