@@ -26,6 +26,7 @@ Homelab, Betrieb, Dokumentation und Unternehmensgründung. Alles auf Deutsch. Je
 | [bewerbungstraining-fuer-it-berufe](bewerbungstraining-fuer-it-berufe/) | Übungsreihe | Bewerbung, Vorstellungsgespräch und Jobsuche für IT-Berufe mit erfundener Beispielperson, ohne Labor (P73), 8 Module, 36 Stunden, keine Rechtsberatung |
 | [jira-service-management](jira-service-management/) | Übungsreihe | Jira Service Management (N33): ITSM-Grundlagen, Projekte und Rollen, Portal, SLAs und Automatisierung, Wissen, Incident, Change, Assets, Reporting, Integrationen, Governance und Betrieb, 12 Module, 87 Unterrichtseinheiten; Python- und SQLite-Modelle mit erfundenen Tickets, nichts auf Jira ausgeführt |
 | [servicenow](servicenow/) | Übungsreihe | ServiceNow (N34): Plattform und ITSM-Einordnung, Instanz und Architektur, CMDB, Oberflächen, ITSM-Kernprozesse, Katalog und Knowledge, Flow Designer, Scripting, Security, Integrationen, Reporting, Updates und BCDR, 12 Module, 92 Unterrichtseinheiten; Python- und SQLite-Modelle mit erfundenen Daten, nichts auf ServiceNow ausgeführt |
+| [kundenorientierung](kundenorientierung/) | Übungsreihe | Kundenorientierung und Kommunikation im IT-Support (F49): Fallstudien und Rollenspiele mit Vorgehensschritten, ohne Labor, 8 Module, 24 Stunden, nicht erprobt |
 
 ## Lizenz
 
