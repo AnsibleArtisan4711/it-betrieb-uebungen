@@ -14,3 +14,13 @@ Prüfliste für den ersten Durchlauf: Befund und Datum eintragen, danach den Hin
 | alle | Hyper-V-Schritte, Netplan, Windows-Schritte, PowerShell-Beispiele | – | nicht ausgeführt |
 
 Die Liste ist aus den Warnhinweisen der Module zusammengestellt und **nicht vollständig**; maßgeblich ist der Text der jeweiligen Übung („nicht bestätigt“).
+
+## Ergänzt mit den Schritt-für-Schritt-Anleitungen (04.12.2026)
+
+| Modul | Aussage oder Befehl | Status | Was zu prüfen ist |
+|---|---|---|---|
+| 02 | Schlüssel, Paketquelle, `apt`-Schritte, Elasticsearch-Verbindung | Q | Ausführen; ob `sudo` vor `zammad run` nötig ist; Webserver-Einrichtung |
+| 02 | Installation von Elasticsearch selbst (`systemctl enable`, Passwortanzeige) | – | Anleitung von Elastic folgen |
+| 08 | Aufbau der Anfrage zum Anlegen eines Tickets, `sender` | Q | Antwort und Fehlercodes im Labor |
+| 03–08 | Alle Menüpfade und Bedienelemente der Oberfläche | – | Beschriftungen notieren |
+| 01, 02, 06 | Hyper-V-, Netplan-, Windows-, `scp`-, `systemctl`-Befehle | – | nicht ausgeführt |

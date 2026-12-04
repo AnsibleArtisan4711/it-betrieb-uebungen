@@ -4,6 +4,8 @@ Laborreihe mit Zammad (Open Source), Ubuntu 24.04, Nginx, PostgreSQL, Elasticsea
 
 > **Prüfstand, ehrlich:** **Kein Schritt in Zammad, Ubuntu, Hyper-V oder Windows wurde ausgeführt.** Nur die Fristrechnung (Python) wurde real gerechnet. Alle Menüpfade sind gegen die Dokumentation geprüft, nicht ausprobiert. Offene Punkte: [`befehle-nicht-bestaetigt.md`](befehle-nicht-bestaetigt.md); Anmerkungen zum Lehrplan: [`lehrplan-korrekturen.md`](lehrplan-korrekturen.md).
 
+> **04.12.2026:** Alle acht Module um „Hintergrund“ und „Schritt für Schritt“ ergänzt. Die neuen Anleitungen sind **nicht ausgeführt**. Neu: [`werkzeuge-einrichten.md`](werkzeuge-einrichten.md).
+
 ## Umgebung
 
 Hyper-V mit zwei VMs (`zammad-srv` Ubuntu 24.04, `client-pc` Windows 11) am privaten Switch `Private-Switch`; Adressen `192.168.100.10/24` und `.20/24`, Domäne `zammad.example.internal`. Details in Modul 01.

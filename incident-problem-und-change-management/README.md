@@ -4,6 +4,8 @@ Fallstudien- und Dokumentationsaufgaben zu ITIL-4-Practices mit der fiktiven `ex
 
 > **Prüfstand, ehrlich:** **Es wurde nichts installiert.** Real ausgeführt wurden nur die Rechenhilfen (Python 3, ohne Fremdpakete); ihre Ausgaben stehen in den Ordnern `beispiele/`. Die Aufgaben wurden nicht mit Lernenden erprobt; ITIL-Begriffe sind nicht gegen das Buch geprüft. Offene Punkte: [`befehle-nicht-bestaetigt.md`](befehle-nicht-bestaetigt.md); Anmerkungen zum Lehrplan: [`lehrplan-korrekturen.md`](lehrplan-korrekturen.md).
 
+> **04.12.2026:** Alle acht Module um „Hintergrund“ und „Schritt für Schritt“ (Vorgehensschritte mit Zusatzfällen) ergänzt. Nicht mit Lernenden erprobt.
+
 ## Umgebung
 
 Es gibt **kein technisches Labor**: keine VMs, keine Installation. Benötigt werden nur Office-Software (Textverarbeitung, Tabellenkalkulation) oder Papier. Beispieldaten (Logauszug, Ticketliste, Vorlagen) liegen in den Modulordnern; wo Rechenaufgaben ein Python-Skript haben, steht die echte Ausgabe in `beispiele/`.

@@ -12,3 +12,4 @@ Beim Ausarbeiten aufgefallene Punkte. Der Lehrplan folgt dem Excel-Lehrplan; Rah
 | 6 | alle | **Quellen:** Es wurde keine externe Quelle gelesen. | Aktuelle Atlassian-Dokumentation und ITIL-Begriffe prüfen. |
 | 7 | alle | **Prioritäten:** Unverändert aus dem Excel: Priorität 1 sind die Module 1, 2, 3, 4, 6 und 11 (43 UE), Priorität 2 die Module 5, 7, 8, 9 und 10 (37 UE), Priorität 3 das Modul 12 (7 UE). | – |
 | 8 | 03, 04, 09, 12 | **Zahlen und Preise:** SLA-Ziele, Schwellen, Lizenzpreise, Importraten und Bewertungen sind erfundene Beispiele und ersetzen weder Herstellerangaben noch Verträge. | Eigene Werte einsetzen. |
+| 9 | alle | **Anleitungen:** Am 04.12.2026 um Teil B (Testinstanz) ergänzt; Bezeichnungen wie Projekt/Space und Issue/Work item ändern sich bei Atlassian. | Beim ersten Durchlauf anpassen. |

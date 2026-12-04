@@ -6,6 +6,7 @@ Alle nennenswerten Änderungen an diesem Repository. Format nach [Keep a Changel
 
 ### Hinzugefügt
 
+- 04.12.2026: `uebung.md` mit Schritt-für-Schritt-Anleitungen in allen 17 Modulen, `werkzeuge-einrichten.md`, `befehle-nicht-bestaetigt.md`, `lehrplan-korrekturen.md`; Skriptkapitel unverändert
 - Skript als Markdown: `skript.md` und `README.md` in jedem der 17 Modulordner, `docs/skript-einleitung.md` und `docs/skript-quellenverzeichnis.md` (aus der LaTeX-Quelle umgewandelt, 375 Codebeispiele zeichengleich geprüft, Inline-Codes vollständig übernommen)
 - Lizenzen: MIT für Code (`LICENSE`), CC BY 4.0 für Texte (`LICENSE-DOCS.md`)
 

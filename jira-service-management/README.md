@@ -4,6 +4,8 @@
 
 > **Prüfstand, ehrlich:** **Als Python- und SQLite-Modell im Cloud-Container ausgeführt (Ubuntu 24.04.5), nicht auf Jira Service Management.** Es lief kein Jira und kein Confluence; die Skripte rechnen mit 60 erfundenen Tickets, JQL steht als Text. Aussagen zu Atlassian-Diensten sind Fachwissen und nicht bestätigt. Es wurde keine externe Quelle gelesen, nur der Excel-Lehrplan. Offene Punkte: [`befehle-nicht-bestaetigt.md`](befehle-nicht-bestaetigt.md); Anmerkungen zum Lehrplan: [`lehrplan-korrekturen.md`](lehrplan-korrekturen.md).
 
+> **04.12.2026:** Alle zwölf Module um „Hintergrund“ und „Schritt für Schritt“ ergänzt (Teil A Modell, Teil B eigene Testinstanz, **nicht ausgeführt**). Neu: [`werkzeuge-einrichten.md`](werkzeuge-einrichten.md).
+
 ## Umgebung
 
 Es ist kein eigenes Labor vorgegeben; eine Jira-Service-Management-Testinstanz für den optionalen Teil der Aufgaben wurde **nicht** aufgebaut. Die Skripte arbeiten unter `/tmp/jsm33`.
