@@ -12,3 +12,5 @@ Prüfliste für den ersten Durchlauf: Befund und Datum eintragen, danach den Hin
 | alle | Zahlen, Termine, Preise | – | sind erfunden |
 
 Die Liste ist aus den Warnhinweisen der Module zusammengestellt und **nicht vollständig**; maßgeblich ist der Text der jeweiligen Übung.
+
+**Nachtrag 18.12.2026:** die Ausgabe entsprach `beispiele/` ohne Abweichung Nicht ausgeführt: Planungs- und Schreibaufgaben, Projektmanagement-Werkzeuge.  Es wurde keine externe Quelle gelesen.
