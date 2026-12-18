@@ -24,6 +24,12 @@ Es gibt **kein technisches Labor**: keine VMs, keine Installation. Benötigt wer
 
 Summe 36,75 Stunden. 1 Modul mit Priorität 2 dient der Vertiefung; kein Pflichtmodul setzt es voraus.
 
+## Weitere Dateien
+
+- [werkzeuge-einrichten.md](werkzeuge-einrichten.md): benötigte Werkzeuge und Regeln für das Labor.
+- [befehle-nicht-bestaetigt.md](befehle-nicht-bestaetigt.md) und [lehrplan-korrekturen.md](lehrplan-korrekturen.md).
+- Seit dem 18.12.2026 hat jedes Modul „Hintergrund“ und „Schritt für Schritt“ mit der Kennzeichnung ausgeführt oder nicht ausgeführt je Aufgabe.
+
 ## Aufbau eines Moduls
 
 Ordner `NN-kurzname/` mit `README.md`, der Übung `NN.1-….md`, gegebenenfalls Beispieldaten, Vorlagen und Skripten sowie `beispiele/` mit der echten Ausgabe der Rechenhilfen.

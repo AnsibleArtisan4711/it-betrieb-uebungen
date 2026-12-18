@@ -15,3 +15,5 @@ Prüfliste für den ersten Durchlauf: Befund und Datum eintragen, danach den Hin
 | 09 | Kriterienlisten der Behörde für die Folgenabschätzung | – | nachlesen |
 
 Die Liste ist aus den Warnhinweisen der Module zusammengestellt und **nicht vollständig**; maßgeblich ist der Text der jeweiligen Übung.
+
+**Nachtrag 18.12.2026:** die Ausgabe entsprach `beispiele/` ohne Abweichung Nicht ausgeführt: Rechtsaussagen (keine Rechtsberatung, nicht von einer Fachperson geprüft), Schreib- und Zuordnungsaufgaben.  Es wurde keine externe Quelle gelesen.
