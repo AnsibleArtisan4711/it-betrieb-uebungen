@@ -10,3 +10,5 @@ Prüfliste für den ersten Durchlauf: Befund und Datum eintragen, danach den Hin
 | 01, 03, 04, 05, 08 | Rechenaufgaben | L (Python) | – |
 
 Die Liste ist aus den Warnhinweisen der Module zusammengestellt und **nicht vollständig**; maßgeblich ist der Text der jeweiligen Übung („nicht bestätigt“).
+
+**Nachtrag 18.12.2026:** die Ausgabe entsprach `beispiele/` ohne Abweichung Nicht ausgeführt: Rechtsvorschriften zur Bereitschaft (nicht geprüft), Schreib- und Entwurfsaufgaben.  Es wurde keine externe Quelle gelesen.
