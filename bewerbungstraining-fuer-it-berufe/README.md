@@ -23,6 +23,12 @@ Es gibt **kein technisches Labor**. Benötigt werden Textverarbeitung mit PDF-Ex
 
 Summe 36 Stunden. Die Module 2 bis 5 (Priorität 1) bilden den Kern; Modul 2, 7 und 8 greifen auf Ergebnisse aus Modul 1 zurück (Zielprofil, Kriterienliste, Wochenplan).
 
+## Weitere Dateien
+
+- [werkzeuge-einrichten.md](werkzeuge-einrichten.md): benötigte Werkzeuge und Regeln für das Labor.
+- [befehle-nicht-bestaetigt.md](befehle-nicht-bestaetigt.md) und [lehrplan-korrekturen.md](lehrplan-korrekturen.md).
+- Seit dem 18.12.2026 hat jedes Modul „Hintergrund“ und „Schritt für Schritt“ mit der Kennzeichnung ausgeführt oder nicht ausgeführt je Aufgabe.
+
 ## Aufbau eines Moduls
 
 Ordner `NN-kurzname/` mit `README.md`, der Übung `NN.1-….md`, gegebenenfalls Beispieldaten, Skripten und Vorlagen sowie `beispiele/` mit der echten Ausgabe der Hilfsskripte.

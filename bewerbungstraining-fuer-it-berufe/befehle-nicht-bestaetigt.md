@@ -14,3 +14,5 @@ Prüfliste für den ersten Durchlauf: Befund und Datum eintragen, danach den Hin
 | alle | Zahlen, Termine, Gehälter, Unternehmen, Personen | – | sind erfunden |
 
 Die Liste ist aus den Warnhinweisen der Module zusammengestellt und **nicht vollständig**; maßgeblich ist der Text der jeweiligen Übung.
+
+**Nachtrag 18.12.2026:** die Ausgabe entsprach `beispiele/` ohne Abweichung Nicht ausgeführt: Schreib- und Übungsaufgaben (Lebenslauf, Anschreiben, Mock-Interview, Gehaltsverhandlung); es gibt keine Befehle in einer fremden Umgebung. Die Rechenhilfen werden mit Dateiargument aufgerufen, zum Beispiel `python3 entscheidung.py kriterien_beispiel.csv`; ohne Argument erscheint nur der Aufrufhinweis. Es wurde keine externe Quelle gelesen.
