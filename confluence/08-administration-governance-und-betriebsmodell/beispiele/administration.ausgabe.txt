@@ -1,0 +1,43 @@
+
+## 1. Space-Eigentümer: Spaces ohne aktiven Eigentümer
+IT     Eigentümer cem    ok
+HR     Eigentümer dora   ok
+KB     Eigentümer anna   ok
+PUB    Eigentümer cem    ok
+~anna  Eigentümer anna   ok
+ALT    Eigentümer fritz  INAKTIV
+
+## 2. Lizenznutzung: aktive Nutzer und Anmeldung in 30 Tagen
+aktive Konten: 7 | angemeldet in 30 Tagen: 5
+Konten ohne Anmeldung in 30 Tagen: ['dora', 'hans']
+
+## 3. Governance-Regeln: Namensschema für Space-Schlüssel (Großbuchstaben)
+ALT    ok
+HR     ok
+IT     ok
+KB     ok
+PUB    ok
+~anna  weicht ab
+
+## 4. Gruppen statt Einzelnutzer: Rechte an Personen finden
+[('ALT', 'fritz', 'admin')]
+
+## 5. Betriebsmodell: Aufgaben und Zuständigkeit (RACI als Tabelle)
+Space anlegen            verantwortlich Admin  Anfrage Team
+Seiten pflegen           verantwortlich Team   Redaktion prüft
+Berechtigungen ändern    verantwortlich Admin  Eigentümer genehmigt
+
+## 6. Änderungsmanagement: Konfigurationsänderungen mit Datum als Protokoll (Modell)
+2026-12-01 cem Space ALT archiviert
+2026-12-10 cem Gruppe leser angelegt
+
+## 7. Hygiene: persönliche Spaces und deren Größe
+~anna 1 Seiten
+
+## 8. Verwaltungs-Bericht: Spaces mit Seiten, Aufrufen und letzter Änderung
+ALT     2 Seiten     3 Aufrufe zuletzt 2019-04-01
+HR      3 Seiten   558 Aufrufe zuletzt 2026-12-08
+IT      8 Seiten  1292 Aufrufe zuletzt 2026-12-05
+KB      5 Seiten  2462 Aufrufe zuletzt 2026-12-11
+PUB     2 Seiten  2150 Aufrufe zuletzt 2026-11-01
+~anna   1 Seiten    40 Aufrufe zuletzt 2026-12-10

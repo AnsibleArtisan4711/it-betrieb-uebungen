@@ -1,0 +1,62 @@
+
+## 1. Inventar vor der Migration: Seiten je Space und Status
+ALT    current   2
+HR     current   3
+IT     current   7
+IT     draft     1
+KB     archived  1
+KB     current   4
+PUB    current   2
+~anna  current   1
+
+## 2. Bereinigung: Kandidaten zum Löschen oder Archivieren
+Archiv Startseite                geändert 2019-03-01, 2 Aufrufe
+Passwort zurücksetzen (alt)      geändert 2024-02-01, 12 Aufrufe
+Projekt Phoenix                  geändert 2019-04-01, 1 Aufrufe
+Runbook Druckerstörung           geändert 2026-11-30, 3 Aufrufe
+
+## 3. Mapping: alte Space-Schlüssel auf neue (Tabelle prüfen)
+Doppelte Ziele: keine
+Nicht vorhandene Quellen: ['PERS']
+
+## 4. Import aus Markdown: einfache Umwandlung in Speicherformat (Modell)
+<h1>Titel</h1><p>Absatz</p><ul><li>Punkt A</li><li>Punkt B</li></ul>
+Wohlgeformt: True
+
+## 5. Links nach der Migration: relative Ziele ohne Seite (Modell)
+Drucker installieren       Ziel 99 FEHLT
+
+## 6. Lebenszyklus: Seiten nach Alter in Klassen
+archivieren  Archiv Startseite
+archivieren  Projekt Phoenix
+archivieren  Passwort zurücksetzen (alt)
+archivieren  Runbook Backup-Wiederherstellung
+archivieren  Drucker installieren
+archivieren  Kontakt
+prüfen       Gehaltsbänder (vertraulich)
+prüfen       WLAN einrichten
+prüfen       Personal Startseite
+aktuell      Betriebshandbuch
+aktuell      Öffentliche Hilfe Startseite
+aktuell      Meeting-Notizen 2026-11
+aktuell      Runbooks
+aktuell      Runbook Druckerstörung
+aktuell      IT-Betrieb Startseite
+aktuell      Wissensdatenbank Startseite
+aktuell      Meeting-Notizen 2026-12
+aktuell      Runbook VPN-Störung
+aktuell      Onboarding-Checkliste
+aktuell      Notizen
+aktuell      Passwort zurücksetzen
+
+## 7. Aufbewahrung: Seiten, die laut Regel 7 Jahre bleiben (Modell)
+Regel im Modell: Archivseiten älter als 7 Jahre dürfen gelöscht werden.
+keine Seite betroffen
+
+## 8. Wellenplan: Spaces nach Größe in Migrationswellen
+Welle 1: ~anna  1 Seiten
+Welle 1: ALT    2 Seiten
+Welle 1: PUB    2 Seiten
+Welle 2: HR     3 Seiten
+Welle 2: KB     5 Seiten
+Welle 2: IT     8 Seiten

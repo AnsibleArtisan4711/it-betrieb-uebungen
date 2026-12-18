@@ -1,0 +1,48 @@
+
+## 1. Space-Berechtigungen als Matrix (Gruppe gegen Space)
+ALT   fritz      admin
+HR    admins     admin
+HR    editoren   view
+IT    admins     admin
+IT    editoren   edit
+IT    editoren   view
+IT    leser      view
+KB    anonym     view
+KB    editoren   edit
+KB    editoren   view
+KB    leser      view
+PUB   admins     admin
+PUB   anonym     view
+
+## 2. Wirksame Rechte: darf Nutzer X im Space Y bearbeiten? (Modell)
+anna  bearbeitet IT: True, KB: True
+dora  bearbeitet IT: False, KB: False
+cem   bearbeitet IT: False, KB: False
+
+## 3. Seitenbeschränkungen: Seiten mit Einschränkungen und ihre Ausnahmen
+Runbook VPN-Störung                edit  nur anna
+Gehaltsbänder (vertraulich)        view  nur dora
+Gehaltsbänder (vertraulich)        edit  nur dora
+
+## 4. Anonymer Zugriff: welche Spaces sind öffentlich lesbar?
+öffentlich lesbar: ['KB', 'PUB']
+Prüfen: enthält KB Seiten mit Label vertraulich? False
+
+## 5. Least Privilege: Admin-Rechte und inaktive Konten
+Admins: ['cem']
+Inaktive Konten mit Gruppe: [('fritz', 'leser')]
+Anmeldung vor über 90 Tagen: ['fritz']
+
+## 6. Vertrauliche Inhalte: Label vertraulich gegen Beschränkung prüfen
+Gehaltsbänder (vertraulich)    Beschränkung vorhanden: True
+
+## 7. Datenschutz: personenbezogene Daten im Text suchen (einfache Muster)
+Kontakt                        E-Mail-Adressen: ['help@lab.example']
+
+## 8. Audit-Modell: Änderungen mit Autor und Datum aufzählen
+2026-12-11  anna     Passwort zurücksetzen
+2026-12-10  anna     Notizen
+2026-12-08  dora     Onboarding-Checkliste
+2026-12-05  anna     Runbook VPN-Störung
+2026-12-03  anna     Meeting-Notizen 2026-12
+Das echte Audit-Protokoll von Confluence wurde nicht geprüft; hier steht nur die Spalte geaendert.

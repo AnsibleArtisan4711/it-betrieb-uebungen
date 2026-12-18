@@ -1,0 +1,36 @@
+
+## 1. Runbooks finden: Seiten mit dem Label runbook
+Runbook VPN-Störung
+Runbook Backup-Wiederherstellung
+
+## 2. Runbook-Pflichtteile prüfen (Muster: Vorgehen, Zertifikat/Prüfung)
+Runbook VPN-Störung                  Liste: True  Hinweis-Makro: True
+Runbook Backup-Wiederherstellung     Liste: False  Hinweis-Makro: False
+
+## 3. Veraltete Runbooks: nicht geändert seit mehr als 180 Tage
+Runbook VPN-Störung                    13 Tage  ok
+Runbook Backup-Wiederherstellung      657 Tage  VERALTET
+
+## 4. Wissensartikel (KB): Aufrufe und Alter der Artikel
+Passwort zurücksetzen           890 Aufrufe, geändert vor 7 Tagen
+WLAN einrichten                 640 Aufrufe, geändert vor 157 Tagen
+Wissensdatenbank Startseite     510 Aufrufe, geändert vor 16 Tagen
+Drucker installieren            410 Aufrufe, geändert vor 535 Tagen
+
+## 5. Doppelte Themen: ähnliche Titel erkennen (difflib)
+0.96  Meeting-Notizen 2026-11  <>  Meeting-Notizen 2026-12
+0.88  Passwort zurücksetzen  <>  Passwort zurücksetzen (alt)
+
+## 6. Verantwortliche: Seiten ohne aktiven Autor
+['Archiv Startseite', 'Projekt Phoenix']
+Autoren der älteren Seiten: ['ben', 'cem', 'emil', 'fritz']
+
+## 7. Checklisten: offene Aufgaben in Seiten zählen
+Onboarding-Checkliste offene Aufgaben: 1
+
+## 8. Prüfplan: Review-Termine nach Alter vorschlagen
+Archiv Startseite                    Review sofort
+Projekt Phoenix                      Review sofort
+Runbook Backup-Wiederherstellung     Review sofort
+Drucker installieren                 Review sofort
+Kontakt                              Review sofort

@@ -1,0 +1,30 @@
+
+## 1. Kostenmodell: Nutzer mal Preis (erfundener Preis)
+aktive Nutzer 7, Preis je Nutzer und Monat 5.00 EUR (erfunden) -> 35.00 EUR
+Echte Preise und Stufen: bei Atlassian nachsehen; sie ändern sich.
+
+## 2. Sparen: aktive Konten ohne Anmeldung in 45 Tagen
+bereits deaktiviert: ['fritz']
+aktiv, aber seit über 45 Tagen ohne Anmeldung: ['dora', 'hans'] -> mögliche Einsparung 10.00 EUR je Monat
+
+## 3. Skalierung: Größe in Seiten und Text
+Seiten: 21 | Zeichen im Text: 888
+
+## 4. Resilienz: Sicherung der Wiki-Datenbank (echt, SQLite)
+Seiten in der Kopie: 21 | Integritätsprüfung: ok
+
+## 5. RPO und RTO: Sicherungsabstand und Wiederanlauf (Rechnung)
+Sicherung alle 24 h -> RPO bis 24 h; Wiederanlauf nach Plan 4 h -> RTO 4 h (Beispielwerte)
+
+## 6. Roadmap: Maßnahmen nach Aufwand und Nutzen sortieren (Modell)
+Labels vereinheitlichen      Nutzen/Aufwand 2.00
+Altbestand archivieren       Nutzen/Aufwand 1.67
+Freigabeprozess einführen    Nutzen/Aufwand 0.80
+
+## 7. Troubleshooting: Symptom zu erstem Prüfschritt (Prüfreihenfolge)
+Seite nicht auffindbar   -> Label, Status, Berechtigung, Suchindex
+Zugriff verweigert       -> Space-Recht, Seitenbeschränkung, Gruppe
+Makro zeigt Fehler       -> Anwendung installiert, Version, Browserkonsole
+
+## 8. Abschlussbericht: Kennzahlen des Wikis
+{"spaces": 6, "seiten": 21, "entwuerfe": 1, "ohne_label": 10}

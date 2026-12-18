@@ -1,0 +1,55 @@
+
+## 1. Space-Typen: team und persönlich unterscheiden (echte Abfrage)
+ALT    Archiv 2019          team        Eigentümer fritz
+HR     Personal             team        Eigentümer dora
+IT     IT-Betrieb           team        Eigentümer cem
+KB     Wissensdatenbank     team        Eigentümer anna
+PUB    Öffentliche Hilfe    team        Eigentümer cem
+~anna  Annas Notizen        persönlich  Eigentümer anna
+
+## 2. Seitenbaum je Space ausgeben
+[IT]
+IT-Betrieb Startseite
+  Runbooks
+    Runbook VPN-Störung
+    Runbook Backup-Wiederherstellung
+    Runbook Druckerstörung [draft]
+  Betriebshandbuch
+  Meeting-Notizen 2026-11
+  Meeting-Notizen 2026-12
+[KB]
+Wissensdatenbank Startseite
+  Passwort zurücksetzen
+  WLAN einrichten
+  Drucker installieren
+  Passwort zurücksetzen (alt) [archived]
+
+## 3. Tiefe des Baums messen (Navigation soll flach bleiben)
+Tiefe 2: Runbook VPN-Störung
+Tiefe 2: Runbook Backup-Wiederherstellung
+Tiefe 2: Runbook Druckerstörung
+Maximale Tiefe: 2
+
+## 4. Waisen finden: Seiten mit nicht vorhandenem Elternteil
+Waisen: keine
+
+## 5. Namensschema der Seitentitel prüfen (Muster: Runbook <Thema>)
+Runbooks                                 prüfen
+Runbook VPN-Störung                      ok
+Runbook Backup-Wiederherstellung         ok
+Runbook Druckerstörung                   ok
+
+## 6. Breadcrumb: Pfad einer Seite von der Startseite aus
+IT-Betrieb Startseite > Runbooks > Runbook VPN-Störung
+
+## 7. Startseite und Verlinkung: Seiten ohne eingehende Verweise (Modell)
+Titel nicht im Text anderer Seiten erwähnt: (einfaches Modell, Verlinkung wird nicht aufgelöst)
+['Archiv Startseite', 'Drucker installieren', 'Gehaltsbänder (vertraulich)', 'IT-Betrieb Startseite', 'Kontakt']
+
+## 8. Archivierung planen: Spaces mit seit über 365 Tagen unveränderten Seiten
+ALT    2 von 2 Seiten älter als 365 Tage
+HR     0 von 3 Seiten älter als 365 Tage
+IT     1 von 8 Seiten älter als 365 Tage
+KB     2 von 5 Seiten älter als 365 Tage
+PUB    1 von 2 Seiten älter als 365 Tage
+~anna  0 von 1 Seiten älter als 365 Tage

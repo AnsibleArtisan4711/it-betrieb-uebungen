@@ -1,0 +1,38 @@
+
+## 1. Seitenzustand als Zustandsautomat: erlaubte Übergänge
+draft      -> ['in_review']
+in_review  -> ['draft', 'approved']
+approved   -> ['archived']
+archived   -> Ende
+draft -> approved: False | in_review -> approved: True
+
+## 2. Vier-Augen-Prinzip: Autor und Freigeber müssen verschieden sein
+Runbook VPN        Autor anna   Freigeber ben    ok
+Runbook Backup     Autor ben    Freigeber ben    VERLETZT
+Betriebshandbuch   Autor gerda  Freigeber cem    ok
+
+## 3. Review-Fristen: überfällige Reviews finden
+Runbook Druckerstörung         Entwurf seit 18 Tagen: ÜBERFÄLLIG
+Frist im Modell: 14 Tage
+
+## 4. Kommentare und Erwähnungen zählen (Modell mit Beispieldaten)
+Counter({'Runbook VPN-Störung': 2, 'Betriebshandbuch': 1})
+Erwähnungen: ['@anna', '@gerda']
+
+## 5. Aufgaben aus Seiten: offene Aufgaben je Verantwortlichem (Modell)
+Counter({'anna': 2, 'dora': 1})
+
+## 6. Benachrichtigungen: wer wird bei Änderung informiert? (Beobachter-Modell)
+Runbook VPN-Störung      -> ben, cem
+Betriebshandbuch         -> anna
+
+## 7. Änderungsprotokoll: nur die Seiten der letzten 14 Tage
+2026-12-11  anna   Passwort zurücksetzen
+2026-12-10  anna   Notizen
+2026-12-08  dora   Onboarding-Checkliste
+2026-12-05  anna   Runbook VPN-Störung
+
+## 8. Freigabe-Bericht: Seiten nach Status und Alter
+archived    1 Seiten, älteste Änderung 2024-02-01
+current    19 Seiten, älteste Änderung 2019-03-01
+draft       1 Seiten, älteste Änderung 2026-11-30

@@ -1,0 +1,57 @@
+
+## 1. Einsatzszenarien: Anforderungen dem passenden Werkzeug zuordnen (Regelmodell)
+Betriebshandbuch mit Versionen und Freigabe        -> Confluence (Seiten, Spaces)
+Störungen mit Fristen bearbeiten                   -> Ticketsystem (nicht Confluence)
+Dateien gemeinsam ablegen und versionieren         -> Dateiablage oder Git
+Meeting-Notizen und Beschlüsse sammeln             -> Confluence (Vorlage Meeting-Notizen)
+Die Zuordnung ist ein Gedankenmodell; Funktionen und Pläne des echten Produkts wurden nicht geprüft.
+
+## 2. Zielbild: Spaces, Seiten und Inhalte zählen (echte SQL-Abfrage)
+ALT    Archiv 2019          team       Seiten: 2
+HR     Personal             team       Seiten: 3
+IT     IT-Betrieb           team       Seiten: 8
+KB     Wissensdatenbank     team       Seiten: 5
+PUB    Öffentliche Hilfe    team       Seiten: 2
+~anna  Annas Notizen        persönlich Seiten: 1
+Seiten gesamt: 21
+
+## 3. Seitenbaum: eine Wissensstruktur als Baum ausgeben
+IT-Betrieb Startseite
+  Runbooks
+    Runbook VPN-Störung
+    Runbook Backup-Wiederherstellung
+    Runbook Druckerstörung [draft]
+  Betriebshandbuch
+  Meeting-Notizen 2026-11
+  Meeting-Notizen 2026-12
+
+## 4. Begriffe: Seitenstatus zählen (current, draft, archived)
+archived   1
+current    19
+draft      1
+Vorsicht: Die Statusnamen sind Modellbegriffe; die echten Zustände (Entwurf, veröffentlicht, archiviert) heißen im Produkt anders oder anders umgesetzt.
+
+## 5. Rollen im Zielbild: Gruppen und Nutzer (echte Auswertung)
+admins     1
+editoren   4
+leser      3
+Inaktive Konten: ['fritz']
+
+## 6. Kennzahlen: Seitenaufrufe je Space und wenig genutzte Seiten
+KB      2462 Aufrufe
+PUB     2150 Aufrufe
+IT      1292 Aufrufe
+HR       558 Aufrufe
+~anna     40 Aufrufe
+ALT        3 Aufrufe
+Seiten unter 10 Aufrufen: ['Runbook Druckerstörung', 'Archiv Startseite', 'Projekt Phoenix']
+
+## 7. Atlassian-Ökosystem im Überblick (Fachwissen, nicht geprüft)
+Jira                       Vorgänge, hier verlinkt aus Seiten
+Jira Service Management    Portal und Wissensartikel (Kurs N33)
+Confluence                 Wissen und Dokumentation
+Namen, Pläne und Funktionsumfang der Produkte ändern sich; in der Atlassian-Dokumentation nachlesen.
+
+## 8. Anti-Patterns: Seiten ohne Label und Seiten mit TODO finden
+ohne Label: ['IT-Betrieb Startseite', 'Runbooks', 'Runbook Druckerstörung', 'Personal Startseite', 'Wissensdatenbank Startseite', 'Passwort zurücksetzen (alt)', 'Öffentliche Hilfe Startseite', 'Notizen', 'Archiv Startseite', 'Projekt Phoenix']
+mit TODO: ['Runbook Backup-Wiederherstellung']

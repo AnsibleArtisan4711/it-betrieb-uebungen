@@ -1,0 +1,40 @@
+
+## 1. REST-Nutzlast als JSON bauen und prüfen (Seite anlegen)
+{"type": "page", "title": "Test", "space": {"key": "IT"}, "body": {"storage": {"value": "<p>Hallo</p>", "representation": "storage"}}}
+Schlüssel: ['body', 'space', 'title', 'type']
+Aufbau nach Fachwissen; die echte API-Version und Pflichtfelder in der Atlassian-Dokumentation prüfen.
+
+## 2. Mock-Server starten und per HTTP abfragen (nicht Confluence)
+Antwort des Mock-Servers: {"results": [{"key": "ALT", "name": "Archiv 2019"}, {"key": "HR", "name": "Personal"}, {"key": "IT", "name": "IT-Betrieb"}, {"key": "KB", "name": "Wissensdatenbank"}, {"key": "PUB", "name": "Öffentliche Hilfe"}, {"key": "~anna", "name": "Annas Notizen"}]}
+
+## 3. Authentifizierung als Muster: Kopfzeile bauen (ohne echtes Token)
+Authorization: Basic bnV0emVyQGxhYi5leGFtcGxlOlBMQVRaSEFMVEVS
+Echte Zugangsdaten und Tokens gehören nie in Skripte oder Repositories.
+
+## 4. Bericht: Seiten je Autor (CSV)
+autor,seiten,aufrufe
+anna,6,1754
+cem,4,2880
+dora,3,558
+ben,2,107
+emil,2,413
+fritz,2,3
+gerda,2,790
+
+## 5. Regel als Modell: Seiten mit Label runbook älter als 180 Tage melden
+Meldung an Eigentümer: ['Runbook Backup-Wiederherstellung']
+
+## 6. Massenänderung zuerst als Trockenlauf: Labels setzen
+WÜRDE LABEL howto SETZEN: Wissensdatenbank Startseite
+WÜRDE LABEL howto SETZEN: Passwort zurücksetzen (alt)
+Trockenlauf: nichts geändert.
+
+## 7. Rate Limit beachten: Wiederholungen mit Wartezeit (Modell der Rückoff-Logik)
+Versuch 1: warte 1 s
+Versuch 2: warte 2 s
+Versuch 3: warte 4 s
+Versuch 4: warte 8 s
+Die echten Limits und Fehlercodes stehen in der Atlassian-Dokumentation und wurden nicht geprüft.
+
+## 8. Bericht: wenig genutzte Seiten (Dashboard-Daten als JSON)
+{"seiten": 21, "wenig_genutzt": ["Runbook Druckerstörung", "Archiv Startseite", "Projekt Phoenix"]}
