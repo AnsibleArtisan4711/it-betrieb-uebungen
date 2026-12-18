@@ -14,3 +14,5 @@ Prüfliste für den ersten Durchlauf: Befund und Datum eintragen, danach den Hin
 | alle | Zuordnung zu ISO/IEC 27005 und ISO/IEC 27002 | – | nicht geprüft |
 
 Die Liste ist aus den Warnhinweisen der Module zusammengestellt und **nicht vollständig**; maßgeblich ist der Text der jeweiligen Übung.
+
+**Nachtrag 18.12.2026:** die Ausgabe entsprach `beispiele/` ohne Abweichung Nicht ausgeführt: Normtexte (nicht gelesen, keine Zertifizierungsvorbereitung), Schreib- und Planungsaufgaben.  Es wurde keine externe Quelle gelesen.
