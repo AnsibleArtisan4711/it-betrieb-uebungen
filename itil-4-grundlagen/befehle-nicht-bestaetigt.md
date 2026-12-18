@@ -11,3 +11,5 @@ Prüfliste für den ersten Durchlauf: Befund und Datum eintragen, danach den Hin
 | 07 | MTTR/MTBF-Rechnung | L (Python) | – |
 
 Die Liste ist aus den Warnhinweisen der Module zusammengestellt und **nicht vollständig**; maßgeblich ist der Text der jeweiligen Übung („nicht bestätigt“).
+
+**Nachtrag 18.12.2026:** `rechner.py` (Modul 07) wurde im Cloud-Container erneut ausgeführt; die Ausgabe ist mit `beispiele/rechner.ausgabe.txt` identisch, eine Variante mit drei Ausfällen von je 1 h ergab MTTR 1,00 h und 98,21 %. Alle anderen Schritte sind Vorgehensschritte ohne Ausführung. Die ITIL-4-Begriffe (Leitprinzipien, SVS, Change-Typen, Continual Improvement Model, RACI) sind weiter nicht gegen das Buch geprüft.
